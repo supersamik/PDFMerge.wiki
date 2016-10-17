@@ -4,7 +4,9 @@ This simple Windows command line software help you to merge two PDF files. Devel
 ### The command line syntax
 
 **Dest**: merged PDF file
+
 **A**: first PDF file to merge
+
 **B**: second PDF file to merge
 
 _**Example:**_
